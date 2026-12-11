@@ -21,3 +21,12 @@ test('保留數字和非英文字母', () => {
 test('只有標點時回傳空字串', () => {
   assert.equal(slugify('?!'), '');
 });
+
+test('組合符號留在字裡，不會把字切開', () => {
+  assert.equal(slugify('हिन्दी भाषा'), 'हिन्दी-भाषा');
+  assert.equal(slugify('İstanbul'), 'i̇stanbul');
+});
+
+test('組合和預先組好的重音字母得到同一個 slug', () => {
+  assert.equal(slugify('Café au lait'), slugify('Café au lait'));
+});
