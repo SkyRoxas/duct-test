@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-TW">
+<meta charset="utf-8">
+<title>訂單</title>
+<style>
+  body { font: 16px -apple-system, "PingFang TC", sans-serif; max-width: 480px; margin: 40px auto; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 8px; border-bottom: 1px solid #ddd; }
+  td.amount { text-align: right; }
+  #total { font-weight: 700; margin: 16px 8px; text-align: right; }
+  button { width: 100%; padding: 12px; font-size: 16px; background: #2563eb; color: #fff; border: 0; border-radius: 6px; }
+</style>
+<h1>訂單</h1>
+<table id="items"></table>
+<p id="total"></p>
+<button id="checkout">結帳</button>
+<script type="module" src="./app.js"></script>
+</html>
